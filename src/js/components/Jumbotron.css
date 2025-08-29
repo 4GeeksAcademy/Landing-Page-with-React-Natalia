@@ -1,0 +1,21 @@
+.jumbotron-image {
+  background-image: url('src/img/planes.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  position: relative;
+}
+
+.jumbotron-image::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.1); 
+  z-index: 1;
+}
+
+.jumbotron-image .container {
+  z-index: 2;
+  position: relative;
+}

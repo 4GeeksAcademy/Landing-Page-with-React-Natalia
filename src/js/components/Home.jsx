@@ -1,6 +1,8 @@
 
 import React from "react";
 import Navbar from "./Navbar.jsx"; 
+import Jumbotron from "./Jumbotron.jsx";
+import Card from "./Card.jsx";
 import Footer from "./Footer.jsx";
 
 
@@ -8,7 +10,9 @@ const Home = () => {
   return (
     <div>
       <Navbar />
-      <h1>Hello from Home!</h1>
+      <Jumbotron />
+      <Card />
+      <Footer /> 
     </div>
   );
 };

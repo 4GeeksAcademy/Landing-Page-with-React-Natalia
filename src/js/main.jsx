@@ -9,7 +9,7 @@ import "bootstrap";
 import '../styles/index.css';
 
 // Komponent główny
-import Home from './components/Home.jsx'; // reszte musze dodac
+import Home from './components/Home.jsx'; 
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
